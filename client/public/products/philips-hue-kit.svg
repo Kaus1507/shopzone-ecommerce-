@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c026d3" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="300" fill="#fdf4ff"/>
+  <circle cx="390" cy="55" r="75" fill="#c026d3" opacity="0.08"/>
+  <circle cx="70" cy="250" r="85" fill="#c026d3" opacity="0.08"/>
+  <circle cx="230" cy="125" r="46" fill="url(#g1)"/><path d="M205 162h50l-8 38h-34z" fill="#64748b"/><rect x="215" y="202" width="30" height="10" rx="4" fill="#334155"/>
+  <text x="230" y="272" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">PHILIPS HUE SMART LED</text>
+</svg>

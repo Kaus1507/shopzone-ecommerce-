@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="300" fill="#ecfdf5"/>
+  <circle cx="390" cy="55" r="75" fill="#059669" opacity="0.08"/>
+  <circle cx="70" cy="250" r="85" fill="#059669" opacity="0.08"/>
+  <rect x="165" y="62" width="130" height="168" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="5"/><rect x="165" y="62" width="20" height="168" rx="4" fill="#059669"/><text x="240" y="154" text-anchor="middle" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#047857">&#8377;</text>
+  <text x="230" y="272" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">PSYCHOLOGY OF MONEY</text>
+</svg>

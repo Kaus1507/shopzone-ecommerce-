@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="300" fill="#eff6ff"/>
+  <circle cx="390" cy="55" r="75" fill="#1d4ed8" opacity="0.08"/>
+  <circle cx="70" cy="250" r="85" fill="#1d4ed8" opacity="0.08"/>
+  <path d="M168 65h124l12 155h-52l-22-96-22 96h-52z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="4" stroke-linejoin="round"/><rect x="168" y="65" width="124" height="18" fill="#1e40af"/><line x1="230" y1="83" x2="230" y2="118" stroke="#93c5fd" stroke-width="3"/>
+  <text x="230" y="272" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">LEVI'S 501 JEANS</text>
+</svg>

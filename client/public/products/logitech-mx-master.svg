@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="300" fill="#f8fafc"/>
+  <circle cx="390" cy="55" r="75" fill="#334155" opacity="0.08"/>
+  <circle cx="70" cy="250" r="85" fill="#334155" opacity="0.08"/>
+  <path d="M190 95c0-20 18-32 40-32s40 12 40 32v75c0 28-18 46-40 46s-40-18-40-46V95z" fill="#1e293b"/><rect x="224" y="84" width="12" height="28" rx="6" fill="#94a3b8"/><path d="M190 128c-12 6-14 28 0 36" fill="none" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+  <text x="230" y="272" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">LOGITECH MX MASTER 3S</text>
+</svg>

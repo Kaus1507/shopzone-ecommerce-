@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="300" fill="#f8fafc"/>
+  <circle cx="390" cy="55" r="75" fill="#475569" opacity="0.08"/>
+  <circle cx="70" cy="250" r="85" fill="#475569" opacity="0.08"/>
+  <rect x="155" y="100" width="150" height="114" rx="16" fill="#cbd5e1" stroke="#475569" stroke-width="4"/><path d="M150 102c0-18 160-18 160 0z" fill="#1e293b"/><rect x="210" y="76" width="40" height="14" rx="6" fill="#334155"/><rect x="190" y="135" width="80" height="46" rx="8" fill="#0f172a"/><circle cx="230" cy="158" r="10" fill="#22d3ee"/>
+  <text x="230" y="272" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">INSTANT POT DUO</text>
+</svg>

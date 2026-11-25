@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="300" fill="#f1f5f9"/>
+  <circle cx="390" cy="55" r="75" fill="#2563eb" opacity="0.08"/>
+  <circle cx="70" cy="250" r="85" fill="#2563eb" opacity="0.08"/>
+  <rect x="135" y="82" width="190" height="118" rx="12" fill="#0f172a"/><rect x="145" y="92" width="170" height="98" rx="6" fill="#dbeafe"/><path d="M180 175l35-45 30 22 32-42" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="277" cy="110" r="7" fill="#ef4444"/>
+  <text x="230" y="272" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748b">GARMIN DRIVESMART 66</text>
+</svg>
