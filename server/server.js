@@ -28,7 +28,22 @@ app.use(async (req, res, next) => {
   }
 });
 
-// Health check
+// Root API info & health check
+app.get(['/api', '/api/'], (req, res) => {
+  res.json({
+    success: true,
+    message: 'ShopZone E-Commerce REST API is running',
+    endpoints: {
+      health: '/api/health',
+      auth: '/api/auth',
+      products: '/api/products',
+      cart: '/api/cart',
+      orders: '/api/orders',
+      ai: '/api/ai',
+    },
+  });
+});
+
 app.get('/api/health', (req, res) => {
   res.json({ success: true, message: 'ShopZone API is running' });
 });
